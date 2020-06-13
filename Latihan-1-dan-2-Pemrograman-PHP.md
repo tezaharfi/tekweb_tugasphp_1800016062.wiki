@@ -40,3 +40,4 @@ Langkah langkah mengerjakan latihan 2
 
 
 Setelah itu push File tadi ke repository Github. 
+![push dap](https://user-images.githubusercontent.com/62320683/84571209-fc345880-adbb-11ea-9dc0-9cdaa5e64932.PNG)
